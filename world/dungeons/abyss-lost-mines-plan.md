@@ -13,6 +13,8 @@ Il modello del Perforatore misura circa 418 × 494 × 301 cm in posa neutra. Le 
 
 I sorgenti del blockout e dell’incontro del piano 21 sono pubblicati. Il controllo offline conferma 73 celle, percorsi verso entrambe le nicchie fuori dalla corsia di carica e accesso al chiavistello con l’uscita ancora chiusa. I test C++ autonomi coprono la carica e la ricevuta del chiavistello. Restano da riprodurre in UE 5.6 il viaggio, le collisioni e la ripresa del salvataggio. [Sorgenti](https://github.com/eidolon-game/eidolon-game/commit/129ad709b3f71d305319347d174995a1c2298c81) · [Pianta](https://github.com/eidolon-game/eidolon-game/blob/129ad709b3f71d305319347d174995a1c2298c81/docs/media/quarry-threshold-layout.png)
 
+Lo studio visivo riprende la galleria di 20 × 10 m, le due nicchie e il punto di partenza del Perforatore dal layout. Ardesia tagliata a strati, travi con rinforzi in ferro e binari consumati definiscono il passaggio dalla Foresta Sepolta ai luoghi di scavo. I tre moduli sono stati reimportati in Blender e verificati per scala e mappe. Il dressing della mappa, le collisioni e l’illuminazione in Unreal restano da collaudare. [Render, dettagli e modelli della Soglia di cava](https://github.com/eidolon-game/eidolon-tools/tree/fbe3975cad233f2cd7542de212f8f8d72f51c528/previews/lost-mines/quarry)
+
 ## Progressione della fascia
 
 | Piano | Geometria e incontro | Interazione e condizione d'uscita |
