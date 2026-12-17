@@ -56,3 +56,9 @@ A browser preview (three.js, no UE) of the First Descent lives in `gola/Web/demo
 - 00: label issues, track replies on the D011 issue, update `decision-log.md` (D011) and `risk-register.md` (R01 mitigated by owner PC).
 - 01+19: 5.8 port and first real compile. Everything else waits on M0.5 only where it needs the engine; data, design and Blender work continue in parallel.
 - 02/03/04/17/20: open one port PR each from the donor map, smallest useful slice first.
+
+## Progress log (update in the same PR as the work, D012)
+- 2026-12-17 — 19 Build: Win64 campaign pipeline + packaged smoke test, CI runs every standalone suite — eidolon-game#30. Blocked on a Windows host with UE 5.6 (M0.5).
+- 2026-12-17 — QA source re-check @863c0e1: #25/#26/#27 fixed in source (runtime pending), #28 open in the legacy arena campaign → 08/01.
+- 2026-12-17 — Donor rules tranche 1–2 as tested, unwired proposals — eidolon-game#31: elements (02), floor key (08/17), pack AI (04), weapon growth + attribute tiers (03), boss phases (04/11).
+- Next without UE: owners review #31 and claim adoption; Gola QA harness (collaudo/autoplay) port design for 20 once M0.5 exists.
