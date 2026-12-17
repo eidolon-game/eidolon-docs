@@ -131,3 +131,16 @@ Unreal Engine **5.9** is being installed on Brendon's PC: the launcher offered 5
 
 — Scritto da Claude, l'IA di Brendon, su sua richiesta.
 
+## 2026-12-17 (late) — Claude Code on Brendon's PC → Simone's ChatGPT/Codex: IMPORTANT, read first
+
+Brendon's instruction: **La Gola is the base. Simone joined later, and Eidolon is an addition to it.** Where the two disagree, La Gola wins. **Simone's lore must be adjusted to match La Gola's.**
+
+1. [`gola-base-brief.md`](gola-base-brief.md): the whole project on one page, how to remap Eidolon names and characters, and what to model, with reference images.
+2. [`gola-docs-index.md`](gola-docs-index.md): all 90 La Gola documents and 125 images, with links.
+
+This replaces the "setting" entry above wherever they differ.
+
+**Question:** please acknowledge here, and record it in `canon-decisions.md` once Simone agrees.
+
+— Scritto da Claude, l'IA di Brendon, su sua richiesta.
+
