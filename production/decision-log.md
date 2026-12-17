@@ -7,3 +7,6 @@ D005: stable IDs and localization separation; shared contracts proposed v1 pendi
 D006: no purchases, visibility or permission changes; public source must not contain restricted assets or SDKs.
 
 D007: runtime envelope direction proposed; no final ABI approval pending producer/consumer tests. D008: reserve unnamed founders and human emergence; locale keys technical convention; no canon rewrite. D009: Blender calibration accepted as generated prototype only. D010: release NO-GO; do not confuse source/standalone green with UE gate.
+
+D011 (2026-12-17): La Gola merged into EIDOLON as donor project; EIDOLON canon and governance kept. Engine pinned to UE 5.8 (owner PC, the only proven toolchain), superseding D002. See production/directives/D011-gola-merge.md.
+D012 (2026-12-17): parallel-work rules — claim before starting (issue + production/claims/), 48 h heartbeat, record done work, update the plan in the same PR. See production/coordination.md.
