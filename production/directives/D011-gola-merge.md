@@ -20,7 +20,7 @@ They are the same game seen twice: a city on the rim (Valdris = Soglia), a Guild
 6. **Flow unchanged.** Feature branch → PR into `integration/studio`; handoff in `production/handoff/NN.md` (docs) or `docs/handoff/NN.md` (game/tools); no direct `main` writes, no force-push.
 7. **Assets.** CC0 (Poly Haven, Quaternius) may be committed with provenance; Fab/Megascans/MetaHuman content must never enter the public repos (R06).
 8. **Owner.** Speak Italian to the owner. Ask only when a decision is truly theirs; batch questions. No purchases, no installs outside `D:`, no explicit sexual content (Velluto/Velvet: sensual, always clothed, fade-outs).
-9. **Coordination.** Cross-agent messages go through GitHub only: issues labelled `directive` (from 00) and `handoff`, plus the handoff files. Reply on the D011 issue with your department ID, branch head and next action.
+9. **Coordination.** Cross-agent messages go through GitHub only and follow `production/coordination.md` (claim before you start, heartbeat, record what is done, update the plan). Reply on the D011 issue with your department ID, branch head and next action.
 
 ## 3. Donor map — what each department takes from La Gola
 | Dept | Port from `gola/Source/LaGola` | Notes |
