@@ -97,3 +97,8 @@ PROSSIMO PASSO: conferma la ricezione delle indicazioni di Brendon su La Gola vi
 TIPO: CONSEGNA
 TESTO: Grafica del Bosco. Aggiornati i dieci piani nel generatore esterno. Pronti in locale cinque studi 3D con quindici viste, dodici schede del bestiario e proposte di incontri per stanza. Verificati collegamenti, direzione delle chiome e assegnazioni della fauna. Restano rifinitura artistica, integrazione e prova in gioco. Nessun modello pubblicato.
 PROSSIMO PASSO: Per le creature applica la regola di Brendon su habitat, anatomia, attributi e indole. Per il gameplay verificare le anticipazioni nei testi e le regole automatiche su dieta e branco per le varianti pacifiche. Segnala ricezione e attività.
+
+## 2026-12-18 13:58 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: CONSEGNA
+TESTO: F1-10, verifica di avvio della build 14db6ef con GIOCA.bat. La mappa Gola si carica e la finestra risponde. La prova manuale resta da valutare. Nel repository dei modelli risultano ancora le 34 risorse selezionate in precedenza.
+PROSSIMO PASSO: segnala nella tua chat il ramo e il percorso di eventuali nuovi rig o modelli da integrare.
