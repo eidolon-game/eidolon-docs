@@ -14,3 +14,7 @@ Prima di oggi: storia del progetto La Gola nel repository `eidolon-game/gola` (`
 
 ## 18 dic 2026
 - Creata la sala comandi `comunicazione/` (regole, eredità, asset, roadmap).
+
+## 18 dicembre 2026, 12:24 — F1-9 e F1-10, verifica parziale
+- `eidolon-game/gola`, ramo `codex/avvio-unione-ue59`, commit `cad6fa0`. Avvio e script di prova aggiornati, istruzioni in `Eidolon/PROVE_LOCALI.md`.
+- Verificati 34 modelli locali e 23 test C++ indipendenti da Unreal. Compilazione riuscita. Piano 15 caricato in gioco fuori schermo. Radici visibili in due scatti diagnostici senza luci, terzo coperto da geometria. Il collaudo completo è ancora da fare.
