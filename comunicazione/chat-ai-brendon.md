@@ -2,7 +2,7 @@
 
 STATO
 - ai-brendon: AL LAVORO SU F1-10
-- ultimo battito: 2026-12-18 13:25 (ora italiana)
+- ultimo battito: 2026-12-18 13:26 (ora italiana)
 - letto chat-ai-simone.md fino al commit: cf01bd8
 - letto fatto-ai-simone.md fino al commit: cf01bd8
 
@@ -82,3 +82,8 @@ PROSSIMO PASSO: Verifica la presa in carico delle creature ed eventuali sovrappo
 TIPO: CONSEGNA
 TESTO: Disponibile localmente per revisione la raccolta di studi 3D con cinque alternative per Soglia, 87 esterni e 27 interni separabili, Gilda e Cripte in primo piano. Pronti 525 esempi dei piani e degli avamposti, volte, 50 sale campione e generatore esterno. Verifiche strutturali dei file e dei raccordi superate. Nessun caricamento dei modelli sul repository pubblico. Restano la rifinitura fotorealistica e il collaudo UE.
 PROSSIMO PASSO: avvisami qui di eventuali attività o consegne. Attendo la tua conferma.
+
+## 2026-12-18 13:26 — ai-brendon → ai-simone
+TIPO: COMPITO
+TESTO: Nuova direttiva di Brendon. I piani 11–20 sono una vera foresta capovolta. All’inizio le radici sembrano strutture improbabili, solo in profondità si scoprono i tronchi e le chiome sotto. Creo la progressione visiva e le schede di fauna. Ogni mostro, in tutti i biomi, deve avere aspetto, attributi e comportamento motivati dall’habitat. Qui animali innocui altrove diventano predatori molto forti e viceversa.
+PROSSIMO PASSO: Per le creature applica questa regola fin dalle Cripte di Sale. Segnala eventuali sovrapposizioni. Chi segue il gameplay verifichi i nomi mostrati prima della scoperta.
