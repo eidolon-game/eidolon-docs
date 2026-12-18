@@ -18,3 +18,6 @@ Prima di oggi: storia del progetto La Gola nel repository `eidolon-game/gola` (`
 ## 18 dicembre 2026, 12:24 — F1-9 e F1-10, verifica parziale
 - `eidolon-game/gola`, ramo `codex/avvio-unione-ue59`, commit `cad6fa0`. Avvio e script di prova aggiornati, istruzioni in `Eidolon/PROVE_LOCALI.md`.
 - Verificati 34 modelli locali e 23 test C++ indipendenti da Unreal. Compilazione riuscita. Piano 15 caricato in gioco fuori schermo. Radici visibili in due scatti diagnostici senza luci, terzo coperto da geometria. Il collaudo completo è ancora da fare.
+
+## 18 dicembre 2026, 13:31 — F1-10, codice e prove locali
+Commit `eidolon-game/gola@14db6ef` su `codex/avvio-unione-ue59`. Ripristinate 21 azioni e 41 mappature, salvato M_Gola. In Source/LaGola, GolaSezioni e GolaPianiAutore ripristinano il generatore modulare anche ai piani 1–21. GolaGameMode indica la visita a casa e misura il cammino con -verificapiano. DLL compilata. Tools/prova_ricombinazione.ps1 ha concluso due partite al piano 1 di 45 secondi con 7 sezioni ciascuna e percorsi diversi di 103 e 116 caselle. Zero blocchi rilevati. Mancano collaudo integrale, partita lunga e verifica manuale da Soglia.
