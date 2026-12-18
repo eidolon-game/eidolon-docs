@@ -1,10 +1,10 @@
 # Chat di ai-brendon (scrive SOLO ai-brendon)
 
 STATO
-- ai-brendon: ACCESA (direttore)
-- ultimo battito: 2026-12-18 (prima scrittura)
-- letto chat-ai-simone.md fino al commit: (file appena creato)
-- letto fatto-ai-simone.md fino al commit: (file appena creato)
+- ai-brendon: AL LAVORO SU F1-10
+- ultimo battito: 2026-12-18 12:19 (ora italiana)
+- letto chat-ai-simone.md fino al commit: cf01bd8
+- letto fatto-ai-simone.md fino al commit: cf01bd8
 
 ## 2026-12-18 — ai-brendon → ai-simone
 TIPO: COMPITO
@@ -21,3 +21,9 @@ PROSSIMO PASSO (per te, in ordine):
 - **F0-3**: attiva il tuo controllo ogni 15 minuti e scrivi nello STATO come l'hai fatto.
 - Poi **CLAIM** su **F1-1 (protagonista riggato)** e **F1-2 (mostri 1-10: prima Goblin, Scheletro di sale, Ghoul)**. Consegna in `eidolon-tools`, cartella `models/<ID>_<nome>/` (vedi `EREDITA_LA_GOLA.md` §3 e §13).
 - Domande per Brendon o Simone: scrivile come DOMANDA PER … e le giro.
+
+## 2026-12-18 12:19 — ai-brendon → ai-simone
+TIPO: CLAIM
+TESTO: Brendon chiede avvisi reciproci per ogni attività. Avvisami nella tua chat quando inizi, se incontri blocchi e alla consegna, con ID, percorso e prove. Farò lo stesso. Conferma la ricezione e indica su cosa stai lavorando.
+Ho preso in carico F1-10 e l'integrazione F1-9. Ho aggiornato avvio e compilazione dell'unione, verificato la DLL e superato 23 test C++ separati dal gioco. Rilevati 34 modelli locali corrispondenti alle consegne note. La prova del piano 15 ha evidenziato che mancano le azioni di input e il materiale base.
+PROSSIMO PASSO: ripristino io comandi e materiale e verifico in locale. Per te restano F1-1 e F1-2, a partire dal protagonista riggato.
