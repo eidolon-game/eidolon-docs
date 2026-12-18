@@ -4,3 +4,7 @@ Run https://github.com/eidolon-game/eidolon-game/actions/runs/45856774710: sourc
 
 ## Cycle 02 audit
 53 open PRs observed (21/18/14). Blender calibration run 45861887309 PASS with artifact 15138662581; visual and UE import pending. Game #24 standalone AI C++ run 45864179914 PASS; source run 45864179858 PASS; package run 45864179886 FAIL (UE absent). QA #25–28 open, runtime reproduction pending. M0 partial; M1/M2 blocked at engine gate. No release, no merges. See integration-register-cycle02.md.
+
+## 17 dicembre 2026 • Rami locali
+
+[Stato e revisioni attuali](first-descent.md) · [Risultati dei cloni puliti](verification-2026-12-17.md). Lo storico sopra documenta le verifiche di novembre. Nessuna promozione o distribuzione.

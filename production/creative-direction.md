@@ -25,3 +25,5 @@ Per i Titani, assumere come riferimento visivo iniziale Hercules Disney del 1997
 ## Città e divinità
 
 Seguire i luoghi e i domini in [story.md](../narrative/story.md). Ogni città deve avere una silhouette riconoscibile a distanza. Presentare Vareth come città cancellata in una tavola distinta dalle sette città note, oppure come riquadro separato nella stessa tavola. I sette dèi di Empyrea hanno costumi, materiali e gesti propri. Il primo passaggio è la revisione dei concept 2D prima della modellazione dei design qui proposti.
+
+[Tratta di Valdris, riferimenti interni e prove visive](../art/first-descent-targets.md)

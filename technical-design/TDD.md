@@ -6,3 +6,5 @@ Pin UE5 minor version and compiler before first verified build. Define performan
 
 ## Cycle 02 integration direction
 UE 5.6 remains target. Runtime envelope separates sandbox/campaign, unique event identity and revision; trusted quest validation followed by atomic cursor/receipt/reward commit. ABI provisional pending 01/02/06/08 tests. Failed encounter spawn cannot unlock progress; failed checkpoint read must not reset state. CI standalone/structural/engine gates separate. Blender 4.5.0 calibration artifact verified at run 45861887309; UE import pending.
+
+[Architettura della Prima Discesa](first-descent.md) · [Build e test](../production/first-descent.md)

@@ -59,3 +59,7 @@ Le tre categorie di creature comprendono **325 voci di bestiario**. Ogni voce av
 3. **Integrazione.** Importare in UE 5.6, verificare nella scena e nel comportamento previsto, controllare leggibilità, prestazioni e resa IT/EN dove applicabili. Registrare evidenza e stato di approvazione.
 
 Prima priorità: turnaround di Kael e Noah, disegni ortografici del Crawler e della spada, kit modulare Casa–Gilda–Catacombe. Poi asset e scene necessari al percorso, con revisioni in 2D prima di produrre nuovi modelli.
+
+## Aggiornamento del lotto 1 • 17 dicembre 2026
+
+Il lotto game `ContentSource/FirstDescent` contiene facciata Veyr, giocattolo, involucro del piano 1, grata, Crawler rigido ridotto, tema della famiglia e ambiente dell'Abisso. [Verifiche e hash](verification-2026-12-17.md) · [Criteri di revisione](../art/first-descent-targets.md). Non conteggiare il derivato come nuova specie. Import, collisione, rig, mix e approvazione visiva in UE rimangono aperti.

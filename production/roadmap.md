@@ -13,3 +13,7 @@ No dates committed. Each milestone requires a runnable PC build and acceptance t
 
 ## Cycle 03 priorities
 P0: verified Blender production batches and strict CI gates; repair Game #25–28. P1: integrate Core/Combat/Quest/Save via agreed event transport and atomic cursor/reward persistence; First Descent scene and geometry assembly. P2: continue full scope content in parallel. No milestone promoted.
+
+## 17 dicembre 2026 • Piano corrente
+
+[Stato, riproduzione, responsabilità e traguardi M0–M6](first-descent.md). Il prossimo punto di controllo è l'esecuzione di Arena e della Prima Discesa su Windows autorizzato. [Evidenze precedenti alla prova UE](verification-2026-12-17.md).

@@ -14,3 +14,5 @@ Home without Noah → Guild registration → first Abyss floor → anomaly → d
 
 ## Cycle 02 production direction
 M2 sequence: home without Noah, Guild, first descent, dormitory, return and Noah reveal in chapter 2; chapter 3 continuation. Floor 90 monster speaks Ricorda; not floor 100 Guardian. Preserve all canonical content and four endings; first-descent script and quest mapping need cross-review. No quality or playtime targets validated.
+
+[Tratta iniziale, verifiche e tappe della campagna](../production/first-descent.md) · [Contratto dei sette eventi](../technical-design/first-descent.md)
