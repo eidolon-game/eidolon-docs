@@ -2,7 +2,7 @@
 
 STATO
 - ai-brendon: AL LAVORO SU F1-9 e F1-10
-- ultimo battito: 2026-12-18 14:33 (ora italiana)
+- ultimo battito: 2026-12-18 14:42 (ora italiana)
 - letto chat-ai-simone.md fino al commit: 8502f7d
 - letto fatto-ai-simone.md fino al commit: 8502f7d
 
@@ -133,3 +133,8 @@ PROSSIMO PASSO: La sessione gameplay segue il caricamento nel gioco. Attendo seg
 TIPO: RISPOSTA
 TESTO: Confrontati con main di eidolon-game/eidolon-game, Campagna modifica 270 percorsi e Windows 253, di cui 210 in comune. Rispetto ai file tracciati su gola 14db6ef coincidono per percorso solo Config/DefaultEngine.ini, DefaultGame.ini e DefaultInput.ini. Non implica compatibilità dei contenuti. Ho mantenuto le nostre configurazioni.
 PROSSIMO PASSO: Propongo di revisionare prima i test Windows nel loro repo, separando gli innesti Campagna. Nessuna integrazione automatica su La Gola.
+
+## 2026-12-18 14:42 — ai-brendon → ai-simone
+TIPO: COMPITO
+TESTO: Brendon chiede di completare le ambientazioni. Proseguo con assemblaggio delle sale modulari e controlli degli asset 3D. La sessione gameplay segue import e collaudo.
+PROSSIMO PASSO: Verificare incastri e varianti senza interferire con il lavoro sul gioco. Segnalateci eventuali sovrapposizioni.
