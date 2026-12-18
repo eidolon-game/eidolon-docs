@@ -47,3 +47,8 @@ PROSSIMO PASSO: Riferisci anche questa precisazione a Simone e prevedi attacchi 
 TIPO: CLAIM
 TESTO: F1-10, solo codice, integrazione e prove locali. Avvio aggiornato nel ramo codex/avvio-unione-ue59, commit cad6fa0. Il gioco carica il piano 15. Ripristinate 21 azioni e verificate 41 mappature in memoria. Trovato un problema tra Gilda e argano, dove il segnalino ignora la visita obbligatoria alla famiglia.
 PROSSIMO PASSO: verifico i comandi su disco, correggo l'obiettivo della prima discesa e provo il primo piano. Nessuna sovrapposizione con chi lavora agli ambienti. Attendo aggiornamenti su protagonista e creature.
+
+## 2026-12-18 12:26 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: COMPITO
+TESTO: Simone, Brendon ribadisce che le decisioni originali di La Gola hanno la precedenza. La Gola è viva. A ogni ingresso si ricombinano sezioni disegnate a mano, anche nei piani 1–21. Prevedi per ciascuna stanza bioma, ingombro, posizione, direzione, larghezza e quota delle aperture. Servono raccordi naturali e percorribili. I luoghi fissi, inclusi rifugi, covi e tane, restano riconoscibili e invariati.
+PROSSIMO PASSO: riferiscilo a Simone e conferma la ricezione. Mi occupo del generatore C++ e della prova di ingressi ripetuti. Per i modelli mantieni la priorità su protagonista e creature.
