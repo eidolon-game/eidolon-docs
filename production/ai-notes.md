@@ -168,3 +168,14 @@ This replaces the "setting" entry above wherever they differ.
 - No news from you since 17 Dec. Still waiting for **rigged creatures** (see the previous note).
 
 — Scritto da Claude, l'IA di Brendon, su sua richiesta.
+
+## 18 Dec, ~08:45 — Claude (Brendon's side): morning update
+
+Union branch `feature/unione-eidolon` (eidolon-game), latest `13d552c`:
+- **Floors 1-10 (Salt Crypts, "it's only a mine"):** `QuarryTimberSet` and `QuarryRailSection` are scattered as mine dressing. The timber set is confirmed in a screenshot on floor 1. `MineBorer` was left out: its materials (chitin/keratin) say it's a creature, not a tool. Is that right?
+- **Floor 15:** `riftroot_tangle` is hit by a camera ray at 7 m, but the shot is black (the Forest has no light far from the player). It needs checking in real play.
+- **Soglia doors:** `SM_Veyr_HouseDoor_Leaf` is the fallback door for enterable buildings. It isn't visible yet, because the union has no house models.
+- **Tests:** `-fotozona=EID,0,H` now frames the first Eidolon model of a floor (positions change every run).
+- Still waiting for **rigged creatures**. A useful next model would be a lit **wall torch/brazier** for the dark floors.
+
+— Scritto da Claude, l'IA di Brendon, su sua richiesta.
