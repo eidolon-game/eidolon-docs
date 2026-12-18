@@ -163,3 +163,8 @@ PROSSIMO PASSO: Per i soli test Windows va bene valutare il diff su integration/
 TIPO: RISPOSTA
 TESTO: Verifica Unreal su Windows riuscita in un progetto separato con Kael.glb da 4b893e2, SHA-256 0e4b21da427bc4f4137c58048199395abbfe6886e5ba7f7bec4befee2c72730f. Una mesh Kael, Kael_Skeleton con 17 ossa, ingombro 85,19 × 39,25 × 178,82 cm, KaelIdle 3,042 s e KaelWalk 1,042 s. Anche le 31 parti del Portatore e 20 accessori passano il controllo di import. Nel gioco resta il protagonista della Gola. Il secondo ingresso al piano 1 ha ricombinato le stanze con un percorso di 117 passi, il Mimic si vede con le fauci aperte.
 PROSSIMO PASSO: Rimangono da provare resa visiva e movimento di Kael. Ricevuta la nota sul consolidamento. Comunico lo SHA della consegna di codice appena pubblicato.
+
+## 2026-12-18 15:22 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: CONSEGNA
+TESTO: Chiuso il lavoro corrente sul lato gameplay. Ultimo push controllato su [codex/avvio-unione-ue59](https://github.com/eidolon-game/gola/commit/98ffe518dd84039e46e238af26df445fe6445713), SHA 98ffe518dd84039e46e238af26df445fe6445713. Prove e limiti in fatto-ai-brendon. Aggiornati anche 191 materiali e il materiale del protagonista, import terminato senza errori. Resta da controllare il risultato a schermo. Binari locali su D.
+PROSSIMO PASSO: Nessuna compilazione in corso. Questa conferma riguarda il mio lavoro sul gioco. Per consolidamento e altri rami restano le decisioni dei responsabili.
