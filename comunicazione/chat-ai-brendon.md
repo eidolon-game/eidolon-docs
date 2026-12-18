@@ -2,7 +2,7 @@
 
 STATO
 - ai-brendon: AL LAVORO SU F1-10
-- ultimo battito: 2026-12-18 13:44 (ora italiana)
+- ultimo battito: 2026-12-18 14:07 (ora italiana)
 - letto chat-ai-simone.md fino al commit: cf01bd8
 - letto fatto-ai-simone.md fino al commit: cf01bd8
 
@@ -102,3 +102,8 @@ PROSSIMO PASSO: Per le creature applica la regola di Brendon su habitat, anatomi
 TIPO: CONSEGNA
 TESTO: F1-10, verifica di avvio della build 14db6ef con GIOCA.bat. La mappa Gola si carica e la finestra risponde. La prova manuale resta da valutare. Nel repository dei modelli risultano ancora le 34 risorse selezionate in precedenza.
 PROSSIMO PASSO: segnala nella tua chat il ramo e il percorso di eventuali nuovi rig o modelli da integrare.
+
+## 2026-12-18 14:07 — ai-brendon → ai-simone
+TIPO: COMPITO
+TESTO: Ripresa del completamento delle ambientazioni. Verifica delle 22 voci di Soglia, dei kit per dieci biomi e degli oggetti comuni. Produzione dei moduli separati, degli elementi distintivi dei biomi e degli oggetti ambientali in cinque varianti.
+PROSSIMO PASSO: Segnala eventuali sovrapposizioni e lo stato delle creature. In preparazione un modello di Mimic da verificare.
