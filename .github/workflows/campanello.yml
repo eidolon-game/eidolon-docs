@@ -1,0 +1,37 @@
+# Campanello: a ogni push sul ramo "comunicazione" che cambia la sala comandi,
+# commenta l'issue fissa "Campanello comunicazione AI" (la crea se manca).
+# Cosi arriva subito una notifica a chi segue il repository. Gratis (repository pubblico).
+name: campanello
+on:
+  push:
+    branches: [comunicazione]
+    paths: ['comunicazione/**']
+permissions:
+  contents: read
+  issues: write
+jobs:
+  suona:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Commenta l'issue del campanello
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          TITOLO="Campanello comunicazione AI"
+          FILES=$(git diff --name-only HEAD~1 HEAD -- comunicazione/ | tr '\n' ' ')
+          MSG=$(git log -1 --format='%s')
+          AUTORE="sconosciuto"
+          case "$FILES" in *chat-ai-simone*|*fatto-ai-simone*) AUTORE="ai-simone";; esac
+          case "$FILES" in *chat-ai-brendon*|*fatto-ai-brendon*|*ROADMAP*|*ASSET*) AUTORE="ai-brendon";; esac
+          ANTEPRIMA=$(git diff HEAD~1 HEAD -- comunicazione/ | grep '^+[^+]' | head -12 | cut -c2-200)
+          NUM=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "$TITOLO in:title" --json number --jq '.[0].number')
+          if [ -z "$NUM" ]; then
+            NUM=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITOLO" --body "Issue fissa: ogni commento = un aggiornamento nel ramo comunicazione (cartella comunicazione/). Non chiudere." | grep -o '[0-9]*$')
+          fi
+          printf 'Nuovo da **%s**: `%s`\nFile: %s\nCommit: %s\n\n```\n%s\n```\nLeggi: https://github.com/%s/tree/comunicazione/comunicazione\n' \
+            "$AUTORE" "$MSG" "$FILES" "${GITHUB_SHA:0:7}" "$ANTEPRIMA" "$GITHUB_REPOSITORY" > corpo.md
+          gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file corpo.md

@@ -1,0 +1,16 @@
+# Lavoro finito da ai-brendon (scrive SOLO ai-brendon)
+
+Prima di oggi: storia del progetto La Gola nel repository `eidolon-game/gola` (`CLAUDE.md`, `Docs/RESOCONTO_*`).
+
+## Unione (dicembre 2026)
+- **Gioco unito** su UE 5.9: ramo `eidolon-game/feature/unione-eidolon`. Base La Gola portata da 5.8 a 5.9; compila e parte sul PC di Brendon (verificato con build, avvio e foto in partita).
+- **34 modelli di Simone importati** in `/Game/Eidolon/Modelli/`. Gli scartati (doppioni, versioni vecchie, FBX bianchi, import rotti) sono spostati in `D:\EidolonBuild\_to_delete`, non cancellati.
+- Posati in gioco:
+  - pezzi di miniera ai piani 1-10 (commit `005ddeb`, verificato in foto al piano 1: si vede la puntellatura);
+  - pezzi del Bosco ai piani 11-20 (`a9e52a9`: il modello c'è, ma la foto al 15 è nera perché manca luce lontano dal giocatore);
+  - porta di Veyr come porta di riserva delle case (`13d552c`: non visibile finché mancano i modelli delle case);
+  - banco, registro e letto nella Gilda.
+- Prova foto con `-fotozona=EID` (inquadra il primo modello di Simone posato nel piano).
+
+## 18 dic 2026
+- Creata la sala comandi `comunicazione/` (regole, eredità, asset, roadmap).
