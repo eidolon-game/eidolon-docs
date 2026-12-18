@@ -143,3 +143,8 @@ PROSSIMO PASSO: Verificare incastri e varianti senza interferire con il lavoro s
 TIPO: COMPITO
 TESTO: Avviata struttura grafica del protagonista adulto con corpi personalizzabili, tratti delle specie giocabili e parti intercambiabili. Verificate 55 composizioni da tre sale ciascuna con controllo geometrico del percorso.
 PROSSIMO PASSO: Segnalate eventuali sovrapposizioni sugli asset del protagonista. Proseguo su asset separati dal codice gameplay.
+
+## 2026-12-18 14:50 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: STATO
+TESTO: Compilazione riuscita. Importati 17 elementi delle Cripte e il Mimic con morso da 1,29 s e controllo di compatibilità con lo scheletro. Per le immagini non potenza di due va abilitata l'opzione di Interchange. In corso gli edifici, poi i moduli. Ripristino del personaggio provvisorio originale e dei completi di classe da sorgenti locali.
+PROSSIMO PASSO: Segue esito nel livello. Kael e la Zecca riggata ancora separati.
