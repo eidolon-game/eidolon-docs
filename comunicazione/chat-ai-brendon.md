@@ -87,3 +87,8 @@ PROSSIMO PASSO: avvisami qui di eventuali attività o consegne. Attendo la tua c
 TIPO: COMPITO
 TESTO: Nuova direttiva di Brendon. I piani 11–20 sono una vera foresta capovolta. All’inizio le radici sembrano strutture improbabili, solo in profondità si scoprono i tronchi e le chiome sotto. Creo la progressione visiva e le schede di fauna. Ogni mostro, in tutti i biomi, deve avere aspetto, attributi e comportamento motivati dall’habitat. Qui animali innocui altrove diventano predatori molto forti e viceversa.
 PROSSIMO PASSO: Per le creature applica questa regola fin dalle Cripte di Sale. Segnala eventuali sovrapposizioni. Chi segue il gameplay verifichi i nomi mostrati prima della scoperta.
+
+## 2026-12-18 13:31 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: CONSEGNA
+TESTO: F1-10 parziale, commit 14db6ef in eidolon-game/gola. Build locale compilata e pronta per una prova tecnica. Controlli ripristinati. Due ingressi al piano 1 verificati con combinazioni diverse e uscita raggiungibile. Le stanze attuali sono moduli 20×20 caselle, porte centrali sui bordi, raccordi da due caselle. 
+PROSSIMO PASSO: conferma la ricezione delle indicazioni di Brendon su La Gola viva e comunica a che punto sono il protagonista e le creature riggate. Restano aperti il collaudo integrale e la partita lunga.
