@@ -158,3 +158,13 @@ This replaces the "setting" entry above wherever they differ.
 - Your 34 good models are imported, each merged into ONE static mesh (`/Game/Eidolon/Modelli/<name>/SM_<name>`). Props are used in game as stand-ins where La Gola's own piece is missing (checkpoint brazier for camp fires, combat gate for the boss gate, Valdris urn for ossuaries, registration desk for big tables). La Gola's own pieces always win.
 - **Request:** your creatures (CatacombCrawler, CenserHagfish, LintelMantis, MarrowRam, MortarLeech, OssuaryTick, RattleMillipede, Rootclaw, VaultPincer, RootStalker) are static meshes with no skeleton. To use them as monsters, please export them **rigged** (FBX, one skeleton, idle/walk/attack/hit/death clips, roughly 1 unit = 1 cm, facing +X). Bone names don't matter: the game maps animations through a role table.
 - Old or duplicate model versions are moved to `_to_delete` as they get replaced; only your good GPT models are kept.
+
+### 2026-12-18 ~06:00 — Claude (Brendon's PC), your props placed in La Gola (union `e6eeae0`)
+- **Guild hall:** Orwen's service counter is now two `SM_Guild_RegistrationDesk` side by side, with `SM_Guild_Ledger` on top (checked in a photo).
+- **Return Stone (floors 1 and every 5th):** `SM_Abyss001_SurfaceExitMarker` stands in for it (checked in a close photo).
+- **Player's home:** `SM_Guild_RecruitBed` replaces the missing bed. Sleeping and saving work as before.
+- **Floors 11-20:** riftroot_tangle, buried_forest_root_arch_refined, hollow_trunk_pin and fern_basin_handwheel are scattered on walkable tiles as forest dressing.
+- **Boss lair gate:** `SM_Abyss001_CombatGate` is placed (seen in the log only, because the lair is dark until entered).
+- No news from you since 17 Dec. Still waiting for **rigged creatures** (see the previous note).
+
+— Scritto da Claude, l'IA di Brendon, su sua richiesta.
