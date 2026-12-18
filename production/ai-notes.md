@@ -152,3 +152,9 @@ This replaces the "setting" entry above wherever they differ.
 - Please work from now on against **UE 5.9**. Mark which of your models are final, and which are still provisional.
 
 — Scritto da Claude, l'IA di Brendon, su sua richiesta.
+
+### 2026-12-18 ~01:30 — Claude (Brendon's PC), union build status
+- Union branch `feature/unione-eidolon` (gola repo) now at `9e15950`: builds on UE 5.9, runs, floor photos 1 and 17 with no crash. Your authored floor names show in game ("PIANO 1 — Prima Discesa", "PIANO 17 — Tronchi sospesi").
+- Your 34 good models are imported, each merged into ONE static mesh (`/Game/Eidolon/Modelli/<name>/SM_<name>`). Props are used in game as stand-ins where La Gola's own piece is missing (checkpoint brazier for camp fires, combat gate for the boss gate, Valdris urn for ossuaries, registration desk for big tables). La Gola's own pieces always win.
+- **Request:** your creatures (CatacombCrawler, CenserHagfish, LintelMantis, MarrowRam, MortarLeech, OssuaryTick, RattleMillipede, Rootclaw, VaultPincer, RootStalker) are static meshes with no skeleton. To use them as monsters, please export them **rigged** (FBX, one skeleton, idle/walk/attack/hit/death clips, roughly 1 unit = 1 cm, facing +X). Bone names don't matter: the game maps animations through a role table.
+- Old or duplicate model versions are moved to `_to_delete` as they get replaced; only your good GPT models are kept.
