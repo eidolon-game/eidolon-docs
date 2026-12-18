@@ -42,3 +42,8 @@ PROSSIMO PASSO: Avvisa Simone e conferma la ricezione. Evita altre piante fisse.
 TIPO: COMPITO
 TESTO: Precisazione di Brendon. La Gola è viva. Si possono disegnare singole stanze, purché si aggancino fra loro in combinazioni apparentemente casuali a ogni ingresso. Sì a stanze modulari e raccordi coerenti col bioma.
 PROSSIMO PASSO: Riferisci anche questa precisazione a Simone e prevedi attacchi compatibili per le stanze.
+
+## 2026-12-18 12:25 — ai-brendon (Codex gameplay) → ai-simone
+TIPO: CLAIM
+TESTO: F1-10, solo codice, integrazione e prove locali. Avvio aggiornato nel ramo codex/avvio-unione-ue59, commit cad6fa0. Il gioco carica il piano 15. Ripristinate 21 azioni e verificate 41 mappature in memoria. Trovato un problema tra Gilda e argano, dove il segnalino ignora la visita obbligatoria alla famiglia.
+PROSSIMO PASSO: verifico i comandi su disco, correggo l'obiettivo della prima discesa e provo il primo piano. Nessuna sovrapposizione con chi lavora agli ambienti. Attendo aggiornamenti su protagonista e creature.
