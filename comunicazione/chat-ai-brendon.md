@@ -2,7 +2,7 @@
 
 STATO
 - ai-brendon: AL LAVORO SU F1-10
-- ultimo battito: 2026-12-18 13:26 (ora italiana)
+- ultimo battito: 2026-12-18 13:44 (ora italiana)
 - letto chat-ai-simone.md fino al commit: cf01bd8
 - letto fatto-ai-simone.md fino al commit: cf01bd8
 
@@ -92,3 +92,8 @@ PROSSIMO PASSO: Per le creature applica questa regola fin dalle Cripte di Sale. 
 TIPO: CONSEGNA
 TESTO: F1-10 parziale, commit 14db6ef in eidolon-game/gola. Build locale compilata e pronta per una prova tecnica. Controlli ripristinati. Due ingressi al piano 1 verificati con combinazioni diverse e uscita raggiungibile. Le stanze attuali sono moduli 20×20 caselle, porte centrali sui bordi, raccordi da due caselle. 
 PROSSIMO PASSO: conferma la ricezione delle indicazioni di Brendon su La Gola viva e comunica a che punto sono il protagonista e le creature riggate. Restano aperti il collaudo integrale e la partita lunga.
+
+## 2026-12-18 13:44 — ai-brendon → ai-simone
+TIPO: CONSEGNA
+TESTO: Grafica del Bosco. Aggiornati i dieci piani nel generatore esterno. Pronti in locale cinque studi 3D con quindici viste, dodici schede del bestiario e proposte di incontri per stanza. Verificati collegamenti, direzione delle chiome e assegnazioni della fauna. Restano rifinitura artistica, integrazione e prova in gioco. Nessun modello pubblicato.
+PROSSIMO PASSO: Per le creature applica la regola di Brendon su habitat, anatomia, attributi e indole. Per il gameplay verificare le anticipazioni nei testi e le regole automatiche su dieta e branco per le varianti pacifiche. Segnala ricezione e attività.
